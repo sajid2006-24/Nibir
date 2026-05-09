@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pageTitle">Product — Scentorium BD</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="product.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- TOAST -->
+<div id="toast-container"></div>
+
+<!-- MARQUEE -->
+<div class="mbar">
+  <div class="mtrack" id="marqueeTrack">
+    <span><strong>Free Delivery</strong> on Orders Above BDT 3,000</span>
+    <span><strong>100% Authentic</strong> · Certified Origin</span>
+    <span><strong>Same-Day Delivery</strong> in Dhaka</span>
+    <span>Cash on Delivery Available</span>
+    <span><strong>Gift-Ready Packaging</strong> — Every Order</span>
+    <span>Use Code <strong>SCENTORIUM15</strong> for 15% Off</span>
+    <span>50,000+ Happy Clients Across Bangladesh</span>
+    <span><strong>Free Delivery</strong> on Orders Above BDT 3,000</span>
+    <span><strong>100% Authentic</strong> · Certified Origin</span>
+    <span><strong>Same-Day Delivery</strong> in Dhaka</span>
+    <span>Cash on Delivery Available</span>
+    <span><strong>Gift-Ready Packaging</strong> — Every Order</span>
+    <span>Use Code <strong>SCENTORIUM15</strong> for 15% Off</span>
+    <span>50,000+ Happy Clients Across Bangladesh</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="hdr">
+  <div class="hdr-in">
+    <a href="index.html" class="logo"><span class="logo-n">Scentorium BD</span></a>
+    <div class="srch-center">
+      <div class="srch-wrap">
+        <svg class="srch-ico" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input class="srch-in" id="srchIn" type="text" placeholder="Search fragrances, brands…" autocomplete="off">
+        <button class="srch-clear" id="srchClear" title="Clear">✕</button>
+      </div>
+      <div class="srch-drop" id="srchDrop"></div>
+    </div>
+    <div class="hacts">
+      <div class="cv-wrap">
+        <button class="cv-trigger" id="cvTrigger" title="Currency">
+          <span class="cv-sym-big" id="cvSym">৳</span>
+          <span class="cv-lbl-sm" id="cvLabel">BDT</span>
+        </button>
+        <div class="cv-drop" id="cvDrop">
+          <button class="cv-opt selected" data-cv="BDT" data-sym="৳" data-rate="1"><span class="cv-radio"></span><span class="cv-flag">🇧🇩</span> BDT — Taka</button>
+          <div class="cv-divider"></div>
+          <button class="cv-opt" data-cv="USD" data-sym="$" data-rate="0.0091"><span class="cv-radio"></span><span class="cv-flag">🇺🇸</span> USD — Dollar</button>
+          <div class="cv-divider"></div>
+          <button class="cv-opt" data-cv="EUR" data-sym="€" data-rate="0.0084"><span class="cv-radio"></span><span class="cv-flag">🇪🇺</span> EUR — Euro</button>
+          <div class="cv-divider"></div>
+          <button class="cv-opt" data-cv="GBP" data-sym="£" data-rate="0.0072"><span class="cv-radio"></span><span class="cv-flag">🇬🇧</span> GBP — Pound</button>
+        </div>
+      </div>
+      <button class="hact" id="notifBtn">
+        <span class="hbadge hbadge--red" id="notifBadge"></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+      </button>
+      <button class="hact" id="acctBtn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </button>
+      <button class="hact" id="wishlistBtn">
+        <span class="hbadge" id="wishBadge"></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </button>
+      <button class="hact" id="cartBtn">
+        <span class="hbadge" id="cartBadge"></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-in">
+    <a class="nav-a" href="index.html">Home</a>
+    <a class="nav-a" href="catalog.html">Catalog</a>
+    <div class="nav-item">
+      <a class="nav-a" href="catalog.html?gender=him">For Him <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="nav-drop"><div class="nav-drop-inner cols-3">
+        <div class="nav-drop-col"><div class="nav-drop-head">By Brand</div><a class="nav-drop-link" href="catalog.html?gender=him&brand=Creed">Creed</a><a class="nav-drop-link" href="catalog.html?gender=him&brand=Tom+Ford">Tom Ford</a><a class="nav-drop-link" href="catalog.html?gender=him&brand=Dior">Dior</a><a class="nav-drop-link" href="catalog.html?gender=him&brand=Armani">Armani</a><a class="nav-drop-link" href="catalog.html?gender=him&brand=Versace">Versace</a><a class="nav-drop-link" href="catalog.html?gender=him&brand=Hugo+Boss">Hugo Boss</a></div>
+        <div class="nav-drop-col"><div class="nav-drop-head">By Notes</div><a class="nav-drop-link" href="catalog.html?gender=him&notes=fresh">Fresh &amp; Citrus</a><a class="nav-drop-link" href="catalog.html?gender=him&notes=woody">Woody &amp; Smoky</a><a class="nav-drop-link" href="catalog.html?gender=him&notes=oriental">Oriental &amp; Spicy</a><a class="nav-drop-link" href="catalog.html?gender=him&notes=gourmand">Gourmand</a></div>
+        <div class="nav-drop-col"><div class="nav-drop-head">Quick Picks</div><a class="nav-drop-link fw" href="catalog.html?gender=him&badge=bestseller">⭐ Bestsellers</a><a class="nav-drop-link" href="catalog.html?gender=him&badge=new">New Arrivals</a><a class="nav-drop-link sale-clr" href="catalog.html?gender=him&badge=sale">🔥 On Sale</a></div>
+      </div></div>
+    </div>
+    <div class="nav-item">
+      <a class="nav-a" href="catalog.html?gender=her">For Her <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="nav-drop"><div class="nav-drop-inner cols-3">
+        <div class="nav-drop-col"><div class="nav-drop-head">By Brand</div><a class="nav-drop-link" href="catalog.html?gender=her&brand=Chanel">Chanel</a><a class="nav-drop-link" href="catalog.html?gender=her&brand=Dior">Dior</a><a class="nav-drop-link" href="catalog.html?gender=her&brand=YSL">YSL</a><a class="nav-drop-link" href="catalog.html?gender=her&brand=Guerlain">Guerlain</a><a class="nav-drop-link" href="catalog.html?gender=her&brand=Valentino">Valentino</a><a class="nav-drop-link" href="catalog.html?gender=her&brand=Prada">Prada</a></div>
+        <div class="nav-drop-col"><div class="nav-drop-head">By Notes</div><a class="nav-drop-link" href="catalog.html?gender=her&notes=floral">Floral</a><a class="nav-drop-link" href="catalog.html?gender=her&notes=oriental">Oriental</a><a class="nav-drop-link" href="catalog.html?gender=her&notes=gourmand">Gourmand</a><a class="nav-drop-link" href="catalog.html?gender=her&notes=fresh">Fresh</a></div>
+        <div class="nav-drop-col"><div class="nav-drop-head">Quick Picks</div><a class="nav-drop-link fw" href="catalog.html?gender=her&badge=bestseller">⭐ Bestsellers</a><a class="nav-drop-link" href="catalog.html?gender=her&badge=new">New Arrivals</a><a class="nav-drop-link sale-clr" href="catalog.html?gender=her&badge=sale">🔥 On Sale</a></div>
+      </div></div>
+    </div>
+    <div class="nav-item">
+      <a class="nav-a" href="catalog.html?gender=unisex">Unisex <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="nav-drop"><div class="nav-drop-inner cols-2">
+        <div class="nav-drop-col"><div class="nav-drop-head">Top Brands</div><a class="nav-drop-link" href="catalog.html?gender=unisex&brand=Tom+Ford">Tom Ford</a><a class="nav-drop-link" href="catalog.html?gender=unisex&brand=Jo+Malone">Jo Malone</a><a class="nav-drop-link" href="catalog.html?gender=unisex&brand=Byredo">Byredo</a><a class="nav-drop-link" href="catalog.html?gender=unisex&brand=Maison+Margiela">Maison Margiela</a><a class="nav-drop-link" href="catalog.html?gender=unisex&brand=Mancera">Mancera</a><a class="nav-drop-link" href="catalog.html?gender=unisex&brand=Nishane">Nishane</a></div>
+        <div class="nav-drop-col"><div class="nav-drop-head">By Character</div><a class="nav-drop-link" href="catalog.html?gender=unisex&notes=woody">Woody</a><a class="nav-drop-link" href="catalog.html?gender=unisex&notes=fresh">Fresh &amp; Green</a><a class="nav-drop-link" href="catalog.html?gender=unisex&notes=oriental">Oriental</a><a class="nav-drop-link" href="catalog.html?gender=unisex&notes=gourmand">Gourmand</a><a class="nav-drop-link fw" href="catalog.html?gender=unisex&badge=bestseller">⭐ Bestsellers</a><a class="nav-drop-link sale-clr" href="catalog.html?gender=unisex&badge=sale">🔥 On Sale</a></div>
+      </div></div>
+    </div>
+    <div class="nav-item">
+      <a class="nav-a" href="catalog.html?type=niche">Niche <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="nav-drop"><div class="nav-drop-inner cols-2">
+        <div class="nav-drop-col"><div class="nav-drop-head">Cult Houses</div><a class="nav-drop-link" href="catalog.html?type=niche&brand=Creed">Creed</a><a class="nav-drop-link" href="catalog.html?type=niche&brand=Tom+Ford">Tom Ford Private</a><a class="nav-drop-link" href="catalog.html?type=niche&brand=Byredo">Byredo</a><a class="nav-drop-link" href="catalog.html?type=niche&brand=Le+Labo">Le Labo</a><a class="nav-drop-link" href="catalog.html?type=niche&brand=Kilian">By Kilian</a><a class="nav-drop-link" href="catalog.html?type=niche&brand=Amouage">Amouage</a></div>
+        <div class="nav-drop-col"><div class="nav-drop-head">Quick Access</div><a class="nav-drop-link fw" href="catalog.html?type=niche">All Niche</a><a class="nav-drop-link" href="catalog.html?type=niche&badge=bestseller">⭐ Bestsellers</a><a class="nav-drop-link" href="catalog.html?type=niche&badge=new">New Niche</a><a class="nav-drop-link" href="catalog.html?type=niche&badge=premium">Premium</a><a class="nav-drop-link sale-clr" href="catalog.html?type=niche&badge=sale">On Sale</a></div>
+      </div></div>
+    </div>
+    <div class="nav-item">
+      <a class="nav-a" href="catalog.html?type=designer">Designer <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="nav-drop"><div class="nav-drop-inner cols-3">
+        <div class="nav-drop-col"><div class="nav-drop-head">Iconic Houses</div><a class="nav-drop-link" href="catalog.html?type=designer&brand=Dior">Dior</a><a class="nav-drop-link" href="catalog.html?type=designer&brand=Chanel">Chanel</a><a class="nav-drop-link" href="catalog.html?type=designer&brand=YSL">YSL</a><a class="nav-drop-link" href="catalog.html?type=designer&brand=Armani">Armani</a><a class="nav-drop-link" href="catalog.html?type=designer&brand=Guerlain">Guerlain</a><a class="nav-drop-link" href="catalog.html?type=designer&brand=Herm%C3%A8s">Hermès</a></div>
+        <div class="nav-drop-col"><div class="nav-drop-head">More Brands</div><a class="nav-drop-link" href="catalog.html?type=designer&brand=Versace">Versace</a><a class="nav-drop-link" href="catalog.html?type=designer&brand=Prada">Prada</a><a class="nav-drop-link" href="catalog.html?type=designer&brand=Burberry">Burberry</a><a class="nav-drop-link" href="catalog.html?type=designer&brand=Hugo+Boss">Hugo Boss</a><a class="nav-drop-link" href="catalog.html?type=designer&brand=Calvin+Klein">Calvin Klein</a><a class="nav-drop-link" href="catalog.html?type=designer&brand=Valentino">Valentino</a></div>
+        <div class="nav-drop-col"><div class="nav-drop-head">Shop By</div><a class="nav-drop-link" href="catalog.html?type=designer&gender=him">For Him</a><a class="nav-drop-link" href="catalog.html?type=designer&gender=her">For Her</a><a class="nav-drop-link" href="catalog.html?type=designer&gender=unisex">Unisex</a><a class="nav-drop-link fw" href="catalog.html?type=designer&badge=bestseller">⭐ Bestsellers</a><a class="nav-drop-link sale-clr" href="catalog.html?type=designer&badge=sale">🔥 On Sale</a></div>
+      </div></div>
+    </div>
+    <div class="nav-item">
+      <a class="nav-a" href="catalog.html?badge=gift">Gift Sets <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="nav-drop"><div class="nav-drop-inner cols-2">
+        <div class="nav-drop-col"><div class="nav-drop-head">By Occasion</div><a class="nav-drop-link" href="catalog.html?badge=gift">Birthday Gifts</a><a class="nav-drop-link" href="catalog.html?badge=gift">Anniversary</a><a class="nav-drop-link" href="catalog.html?badge=gift">Wedding</a><a class="nav-drop-link" href="catalog.html?badge=gift">Corporate</a></div>
+        <div class="nav-drop-col"><div class="nav-drop-head">By Gender</div><a class="nav-drop-link" href="catalog.html?badge=gift&gender=him">Gifts for Him</a><a class="nav-drop-link" href="catalog.html?badge=gift&gender=her">Gifts for Her</a><a class="nav-drop-link" href="catalog.html?badge=gift&gender=unisex">Unisex Gifts</a><a class="nav-drop-link fw" href="catalog.html?badge=gift">View All Gift Sets</a></div>
+      </div></div>
+    </div>
+    <div class="nav-item">
+      <a class="nav-a" href="catalog.html?badge=new">New Arrivals <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="nav-drop"><div class="nav-drop-inner cols-2">
+        <div class="nav-drop-col"><div class="nav-drop-head">Fresh In</div><a class="nav-drop-link fw" href="catalog.html?badge=new">All New Arrivals</a><a class="nav-drop-link" href="catalog.html?badge=new&type=niche">New Niche</a><a class="nav-drop-link" href="catalog.html?badge=new&type=designer">New Designer</a></div>
+        <div class="nav-drop-col"><div class="nav-drop-head">By Gender</div><a class="nav-drop-link" href="catalog.html?badge=new&gender=him">New for Him</a><a class="nav-drop-link" href="catalog.html?badge=new&gender=her">New for Her</a><a class="nav-drop-link" href="catalog.html?badge=new&gender=unisex">New Unisex</a></div>
+      </div></div>
+    </div>
+    <div class="nav-item">
+      <a class="nav-a nav-sale" href="catalog.html?badge=sale">Sale <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="nav-drop"><div class="nav-drop-inner cols-2">
+        <div class="nav-drop-col"><div class="nav-drop-head">By Category</div><a class="nav-drop-link sale-clr" href="catalog.html?badge=sale&type=designer">Sale – Designer</a><a class="nav-drop-link sale-clr" href="catalog.html?badge=sale&type=niche">Sale – Niche</a><a class="nav-drop-link sale-clr" href="catalog.html?badge=sale&badge=gift">Sale – Gift Sets</a></div>
+        <div class="nav-drop-col"><div class="nav-drop-head">By Gender</div><a class="nav-drop-link" href="catalog.html?badge=sale&gender=him">Sale for Him</a><a class="nav-drop-link" href="catalog.html?badge=sale&gender=her">Sale for Her</a><a class="nav-drop-link" href="catalog.html?badge=sale&gender=unisex">Sale Unisex</a><a class="nav-drop-link fw" href="catalog.html?badge=sale">View All Sale</a></div>
+      </div></div>
+    </div>
+    <a class="nav-a" href="#">Contact</a>
+  </div>
+</nav>
+
+<!-- PROMO STRIP -->
+<div class="ps">
+  <div class="ps-in">
+    <div class="pp"><div class="pp-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><span><strong>100% Authentic</strong> Verified Stock</span></div>
+    <div class="pp"><div class="pp-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><span><strong>Free Shipping</strong> Above BDT 3,000</span></div>
+    <div class="pp"><div class="pp-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.5"/></svg></div><span><strong>Easy Returns</strong> 7-Day Policy</span></div>
+    <div class="pp"><div class="pp-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div><span><strong>Cash on Delivery</strong> Nationwide</span></div>
+    <div class="pp"><div class="pp-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div><span><strong>Gift Packaging</strong> Every Order</span></div>
+  </div>
+</div>
+
+<!-- BREADCRUMB -->
+<div class="pw pd-breadcrumb">
+  <a href="index.html">Home</a>
+  <span class="sep">›</span>
+  <a href="catalog.html">All Fragrances</a>
+  <span class="sep">›</span>
+  <span id="pdBrandCrumb">Brand</span>
+  <span class="sep">›</span>
+  <span id="pdNameCrumb">Product</span>
+</div>
+
+<!-- NOT FOUND -->
+<div id="pdNotFound" class="pd-not-found pw" style="display:none">
+  <h2>Product Not Found</h2>
+  <p>We couldn't find this fragrance. Please browse our full collection.</p>
+  <a href="catalog.html" class="promo-btn" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none">Browse Catalog
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+  </a>
+</div>
+
+<!-- MAIN PRODUCT -->
+<div id="pdMain">
+
+<!-- PRODUCT SECTION -->
+<section class="pd-section">
+  <div class="pw pd-wrap">
+
+    <!-- ── GALLERY ── -->
+    <div class="pd-gallery">
+      <div class="pd-main-img-wrap">
+        <img id="pdMainImg" src="" alt="">
+        <span id="pdGalBadge" class="pd-gal-badge"></span>
+        <button class="pd-gal-wish" id="pdGalWish" onclick="toggleWish()" title="Save to Wishlist">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+      </div>
+      <div class="pd-thumbs" id="pdThumbs"></div>
+    </div>
+
+    <!-- ── INFO ── -->
+    <div class="pd-info">
+
+      <div class="pd-brand-chip" id="pdBrandChip"></div>
+      <h1 class="pd-title" id="pdTitle"></h1>
+      <p style="font-size:.82rem;color:var(--ink-muted);margin:-6px 0 14px;font-style:italic" id="pdDesc"></p>
+
+      <div class="pd-rating-row">
+        <span class="pd-stars" id="pdStars">★★★★★</span>
+        <span class="pd-rating-val" id="pdRatingVal">4.8</span>
+        <span class="pd-review-ct" id="pdReviewCt" onclick="switchTab('reviews')" style="cursor:pointer">(234 reviews)</span>
+      </div>
+
+      <div class="pd-price-block">
+        <span class="pd-price" id="pdPrice"></span>
+        <span class="pd-orig" id="pdOrig"></span>
+        <span class="pd-save-tag" id="pdSaveTag"></span>
+      </div>
+
+      <div class="pd-divider"></div>
+
+      <!-- Size -->
+      <div class="pd-opt-label">Size</div>
+      <div class="pd-opts" id="pdSizes"></div>
+
+      <!-- Concentration -->
+      <div class="pd-opt-label">Concentration</div>
+      <div class="pd-opts" id="pdConcs"></div>
+
+      <!-- Qty -->
+      <div class="pd-qty-wrap">
+        <span class="pd-qty-label">Qty</span>
+        <div class="pd-qty-row">
+          <button class="pd-qty-btn" onclick="changeQty(-1)">−</button>
+          <span class="pd-qty-num" id="pdQtyNum">1</span>
+          <button class="pd-qty-btn" onclick="changeQty(1)">+</button>
+        </div>
+      </div>
+
+      <!-- CTAs -->
+      <div class="pd-cta-row">
+        <button class="pd-add-btn" id="pdAddBtn" onclick="addProductToCart()">Add to Bag</button>
+        <button class="pd-wish-action" id="pdWishAction" onclick="toggleWish()" title="Save to Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+      </div>
+
+      <!-- Trust -->
+      <div class="pd-trust-grid">
+        <div class="pd-trust-item"><div class="pd-trust-dot">✓</div>100% Authentic</div>
+        <div class="pd-trust-item"><div class="pd-trust-dot">✓</div>7-Day Easy Returns</div>
+        <div class="pd-trust-item"><div class="pd-trust-dot">✓</div>Free Ship over ৳3,000</div>
+        <div class="pd-trust-item"><div class="pd-trust-dot">✓</div>Cash on Delivery</div>
+      </div>
+
+      <!-- Delivery -->
+      <div class="pd-delivery-box">
+        <div class="pd-delivery-row">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          <span><strong>Same-day delivery</strong> in Dhaka (order before 2pm)</span>
+        </div>
+        <div class="pd-delivery-row">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+          <span>2–3 business days nationwide · tracked shipment</span>
+        </div>
+        <div class="pd-delivery-row">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          <span>Premium gift-ready packaging at no extra cost</span>
+        </div>
+      </div>
+
+      <!-- Share -->
+      <div class="pd-share-row">
+        <span class="pd-share-lbl">Share</span>
+        <a class="pd-share-btn" href="#" title="Share on Facebook" onclick="event.preventDefault();showToast('Link copied!','success')">Fb</a>
+        <a class="pd-share-btn" href="#" title="Share on Instagram" onclick="event.preventDefault();showToast('Link copied!','success')">Ig</a>
+        <a class="pd-share-btn" href="#" title="Share on WhatsApp" onclick="event.preventDefault();navigator.clipboard?.writeText(location.href);showToast('Link copied!','success')">Wa</a>
+      </div>
+
+    </div><!-- /pd-info -->
+  </div><!-- /pd-wrap -->
+</section>
+
+<!-- TABS SECTION -->
+<section class="pd-tabs-section pw">
+
+  <div class="pd-tabs-nav">
+    <button class="pd-tab-btn active" data-tab="about" onclick="switchTab('about')">About</button>
+    <button class="pd-tab-btn" data-tab="notes" onclick="switchTab('notes')">Scent Notes</button>
+    <button class="pd-tab-btn" data-tab="delivery" onclick="switchTab('delivery')">Delivery &amp; Returns</button>
+    <button class="pd-tab-btn" data-tab="reviews" onclick="switchTab('reviews')">Reviews <span class="pd-tab-review-count" id="tabReviewCount"></span></button>
+  </div>
+
+  <!-- About -->
+  <div class="pd-tab-pane active" id="tab-about">
+    <div class="pd-about-grid">
+      <p class="pd-about-text" id="pdAboutText"></p>
+      <div class="pd-quick-facts" id="pdQuickFacts"></div>
+    </div>
+  </div>
+
+  <!-- Scent Notes -->
+  <div class="pd-tab-pane" id="tab-notes">
+    <div class="pd-notes-wrap">
+      <div class="pd-notes-col">
+        <div class="pd-notes-icon">🌿</div>
+        <div class="pd-notes-lbl">Top Notes</div>
+        <div class="pd-notes-list" id="notesTop" style="white-space:pre-line"></div>
+      </div>
+      <div class="pd-notes-col">
+        <div class="pd-notes-icon">🌸</div>
+        <div class="pd-notes-lbl">Heart Notes</div>
+        <div class="pd-notes-list" id="notesHeart" style="white-space:pre-line"></div>
+      </div>
+      <div class="pd-notes-col">
+        <div class="pd-notes-icon">🪵</div>
+        <div class="pd-notes-lbl">Base Notes</div>
+        <div class="pd-notes-list" id="notesBase" style="white-space:pre-line"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Delivery -->
+  <div class="pd-tab-pane" id="tab-delivery">
+    <div class="pd-delivery-grid">
+      <div class="pd-del-card">
+        <div class="pd-del-icon">🚚</div>
+        <div class="pd-del-title">Same-Day Delivery</div>
+        <div class="pd-del-desc">Order before 2:00 PM and receive your fragrance the same day within Dhaka. Tracked and handled with care.</div>
+      </div>
+      <div class="pd-del-card">
+        <div class="pd-del-icon">📦</div>
+        <div class="pd-del-title">Nationwide Shipping</div>
+        <div class="pd-del-desc">2–3 business days to all divisions. Free shipping on orders above BDT 3,000. Every order is tracked end-to-end.</div>
+      </div>
+      <div class="pd-del-card">
+        <div class="pd-del-icon">↩️</div>
+        <div class="pd-del-title">Easy 7-Day Returns</div>
+        <div class="pd-del-desc">Not satisfied? Return within 7 days of delivery, no questions asked. Refund processed within 2–3 business days.</div>
+      </div>
+      <div class="pd-del-card">
+        <div class="pd-del-icon">💳</div>
+        <div class="pd-del-title">Cash on Delivery</div>
+        <div class="pd-del-desc">Pay on delivery — available nationwide. Alternatively, pay securely via bKash, Nagad, or bank transfer.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reviews Tab Pane -->
+  <div class="pd-tab-pane" id="tab-reviews">
+
+    <!-- Rating summary -->
+    <div class="rv-summary" id="rvSummary">
+      <div class="rv-sum-left">
+        <div class="rv-big-score" id="rvBigScore">4.8</div>
+        <div class="rv-big-stars" id="rvBigStars">★★★★★</div>
+        <div class="rv-big-count" id="rvBigCount">0 reviews</div>
+      </div>
+      <div class="rv-bars" id="rvBars"></div>
+    </div>
+
+    <!-- Review list -->
+    <div class="rv-list" id="rvList"></div>
+
+    <!-- Write a review -->
+    <div class="rv-form-wrap">
+      <div class="rv-form-title">Write a Review</div>
+      <div class="rv-form-row">
+        <div class="rv-form-field">
+          <label class="rv-form-lbl">Your Name</label>
+          <input class="rv-form-in" id="rvName" type="text" placeholder="e.g. Rafiq H.">
+          <div class="rv-field-err" id="rvNameErr"></div>
+        </div>
+        <div class="rv-form-field">
+          <label class="rv-form-lbl">Rating</label>
+          <div class="rv-star-pick" id="rvStarPick" data-rating="0">
+            <span class="rv-star-btn" data-v="1">★</span>
+            <span class="rv-star-btn" data-v="2">★</span>
+            <span class="rv-star-btn" data-v="3">★</span>
+            <span class="rv-star-btn" data-v="4">★</span>
+            <span class="rv-star-btn" data-v="5">★</span>
+          </div>
+          <div class="rv-field-err" id="rvRatingErr"></div>
+        </div>
+      </div>
+      <div class="rv-form-field" style="margin-bottom:16px">
+        <label class="rv-form-lbl">Your Review</label>
+        <textarea class="rv-form-ta" id="rvText" rows="4" placeholder="Share your experience with this fragrance — longevity, sillage, occasion…"></textarea>
+        <div class="rv-field-err" id="rvTextErr"></div>
+      </div>
+      <div class="rv-form-field" style="margin-bottom:0">
+        <label class="rv-form-lbl">Verified Purchase? <span style="font-weight:400;text-transform:none;letter-spacing:0;font-size:.72rem;color:var(--ink-muted)">(optional)</span></label>
+        <label class="rv-checkbox-row">
+          <input type="checkbox" id="rvVerified">
+          <span class="rv-checkbox-lbl">I purchased this from Scentorium BD</span>
+        </label>
+      </div>
+      <button class="rv-submit-btn" id="rvSubmitBtn" onclick="submitReview()">Submit Review</button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- RELATED PRODUCTS -->
+<section class="pd-related-section">
+  <div class="pw">
+    <div class="sec-head" style="margin-bottom:36px">
+      <div><p class="eyebrow">You May Also Love</p><h2 class="sh">Related <em>Fragrances</em></h2></div>
+      <a href="catalog.html" class="va">View All</a>
+    </div>
+    <div style="position:relative">
+      <button class="car-arrow car-arrow-left" onclick="relNav(-1)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div class="mw-carousel-outer rel-carousel-outer">
+        <div class="mw-slider" id="relSlider"></div>
+      </div>
+      <button class="car-arrow car-arrow-right" onclick="relNav(1)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+    <div class="mw-dots" id="relDots"></div>
+  </div>
+</section>
+
+</div><!-- /pdMain -->
+
+<!-- FOOTER PROMO -->
+<div class="footer-promo">
+  <p class="footer-promo-title">Get <em>20% Off</em> After Your First Review</p>
+  <p class="footer-promo-sub">Subscribe to our newsletter and receive exclusive deals, early access, and a 20% discount after leaving your first review.</p>
+  <div class="footer-nl-row">
+    <input class="footer-nl-in" id="nlEmail" type="email" placeholder="Your email address">
+    <button class="footer-nl-btn" id="nlBtn">Subscribe</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-cols">
+    <div class="footer-brand">
+      <div class="footer-logo">Scentorium BD</div>
+      <div class="footer-tagline">Bangladesh's premier destination for authentic luxury fragrances, delivered with elegance.</div>
+      <div class="footer-socials">
+        <a class="fsoc" href="https://www.instagram.com/scentorium_bd" target="_blank" rel="noopener" title="Instagram">In</a>
+        <a class="fsoc" href="https://www.facebook.com/scentorium.bd" target="_blank" rel="noopener" title="Facebook">Fb</a>
+        <a class="fsoc" href="https://www.tiktok.com/@scentorium_bd" target="_blank" rel="noopener" title="TikTok">Tk</a>
+        <a class="fsoc" href="https://wa.me/8801XXXXXXXXX" target="_blank" rel="noopener" title="WhatsApp">Wa</a>
+      </div>
+    </div>
+    <div><div class="footer-col-title">Explore</div><ul class="footer-links"><li><a href="catalog.html?badge=new">New Arrivals</a></li><li><a href="catalog.html?badge=bestseller">Best Sellers</a></li><li><a href="catalog.html?type=niche">Niche Collection</a></li><li><a href="catalog.html?type=designer">Designer Brands</a></li><li><a href="catalog.html?badge=sale">Sale</a></li></ul></div>
+    <div><div class="footer-col-title">Shop For</div><ul class="footer-links"><li><a href="catalog.html?gender=him">For Him</a></li><li><a href="catalog.html?gender=her">For Her</a></li><li><a href="catalog.html?gender=unisex">Unisex</a></li><li><a href="catalog.html?badge=gift">Gift Sets</a></li></ul></div>
+    <div><div class="footer-col-title">Support</div><ul class="footer-links"><li><a href="#">Track My Order</a></li><li><a href="#">Returns &amp; Refunds</a></li><li><a href="#">Authenticity Guide</a></li><li><a href="#">FAQs</a></li><li><a href="#">Contact Us</a></li></ul></div>
+    <div><div class="footer-col-title">Company</div><ul class="footer-links"><li><a href="#">About Scentorium</a></li><li><a href="#">Blog &amp; Journal</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">&copy; <span id="fyear"></span> Scentorium BD. All rights reserved.</span>
+    <span class="footer-copy">Dhaka, Bangladesh &bull; 100% Authentic Fragrances</span>
+  </div>
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/8801XXXXXXXXX" class="wa-float" target="_blank" rel="noopener" title="Chat on WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- OVERLAYS & PANELS -->
+<div class="overlay" id="overlay"></div>
+
+<div class="upanel" id="unifiedPanel">
+  <div class="upanel-tabs">
+    <button class="upanel-tab" data-tab="notif" onclick="switchPanelTab('notif')">Notifs</button>
+    <button class="upanel-tab" data-tab="wishlist" onclick="switchPanelTab('wishlist')">Wishlist(<span id="tabWishCount">0</span>)</button>
+    <button class="upanel-tab" data-tab="account" onclick="switchPanelTab('account')">Account</button>
+    <button class="upanel-tab active" data-tab="bag" onclick="switchPanelTab('bag')">Bag(<span id="tabBagCount">0</span>)</button>
+    <button class="upanel-close" onclick="closePanels()">&times;</button>
+  </div>
+  <div class="upanel-body" id="upanelBody"></div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-total-row">
+      <span class="cart-total-label">Total</span>
+      <span class="cart-total-price" id="cartTotal">&#x9F3; 0</span>
+    </div>
+    <button class="cart-checkout-btn" onclick="location.href='checkout.html'">Proceed to Checkout</button>
+  </div>
+</div>
+
+<script src="product.js"></script>
+</body>
+</html>
